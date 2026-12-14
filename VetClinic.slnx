@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/SolutionItems/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VetClinic.Application.UnitTests/VetClinic.Application.UnitTests.csproj" />
+    <Project Path="tests/VetClinic.DataAccess.UnitTests/VetClinic.DataAccess.UnitTests.csproj" />
+    <Project Path="tests/VetClinic.Domain.UnitTests/VetClinic.Domain.UnitTests.csproj" />
+    <Project Path="tests/VetClinic.WebAPI.IntegrationTests/VetClinic.WebAPI.IntegrationTests.csproj" />
+    <Project Path="tests/VetClinic.WebAPI.UnitTests/VetClinic.WebAPI.UnitTests.csproj" />
+  </Folder>
+    <Project Path="src/VetClinic.Application/VetClinic.Application.csproj" />
+    <Project Path="src/VetClinic.Common/VetClinic.Common.csproj" />
+    <Project Path="src/VetClinic.DataAccess/VetClinic.DataAccess.csproj" />
+    <Project Path="src/VetClinic.Domain/VetClinic.Domain.csproj" />
+    <Project Path="src/VetClinic.WebAPI/VetClinic.WebAPI.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Riok.Mapperly" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VetClinic.Application\VetClinic.Application.csproj" />
+    <ProjectReference Include="..\VetClinic.Common\VetClinic.Common.csproj" />
+    <ProjectReference Include="..\VetClinic.DataAccess\VetClinic.DataAccess.csproj" />
+    <ProjectReference Include="..\VetClinic.Domain\VetClinic.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="$(AssemblyName).UnitTests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VetClinic.Common\VetClinic.Common.csproj" />
+    <ProjectReference Include="..\VetClinic.Domain\VetClinic.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

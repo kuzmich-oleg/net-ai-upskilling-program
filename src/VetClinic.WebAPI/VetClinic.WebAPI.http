@@ -1,0 +1,24 @@
+@VetClinic.WebAPI_HostAddress = https://localhost:7237
+
+GET {{VetClinic.WebAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{VetClinic.WebAPI_HostAddress}}/employees?pageNumber=1&pageSize=10
+Accept: application/json
+
+###
+
+POST {{VetClinic.WebAPI_HostAddress}}/employees
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "role": "Veterinarian",
+  "specialization": "Surgeon",
+  "hourlyRate": 30.50
+}
+
+###
